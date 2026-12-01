@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #eef2f7;
+      color: #172b4d;
+      padding: 40px;
+    }
+
+    img {
+      width: 300px;
+      max-width: 90%;
+      border-radius: 12px;
+    }
+
+    button {
+      background-color: navy;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Maxim Ermolinsky</h1>
+
+  <h2>Electrical Engineering Student</h2>
+
+  <p>
+    I'm an electrical engineering student at UTRGV.
+    I'm interested in robotics, electronics,
+    and artificial intelligence.
+  </p>
+
+  <img src="https://picsum.photos/400/250"
+       alt="Portfolio image">
+
+  <p>
+    <a href="https://www.utrgv.edu/" target="_blank">
+      Visit UTRGV
+    </a>
+  </p>
+
+  <button onclick="changeColor()">
+    Click for a surprise!
+  </button>
+
+  <script>
+    function changeColor() {
+      document.body.style.backgroundColor =
+        "#" + Math.floor(Math.random()*16777215)
+          .toString(16).padStart(6, "0");
+    }
+  </script>
+</body>
+</html>
